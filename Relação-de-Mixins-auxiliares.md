@@ -1,3 +1,10 @@
+**AUXILIARES**
+
+```scss
+@include clearfix();
+@include clenter-block();
+```
+
 **GRID**
 
 ```scss
